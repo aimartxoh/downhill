@@ -1,7 +1,7 @@
 // Onomichi Downhill service worker: keeps the whole game (one HTML file with every model, sound and the 3D engine inside)
 // in the device cache so it opens and plays with no connection. VERSION is a hash of the game file written by the build:
 // a new upload changes this file, the browser installs the new version in the background and the game offers "Actualizar".
-const VERSION = "e99087327c1e";
+const VERSION = "e5697c4d6f2f";
 const CACHE = `onomichi-${VERSION}`;
 const FILES = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png", "icons/apple-touch-icon.png", "icons/favicon-64.png"];
 
